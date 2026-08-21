@@ -1,0 +1,599 @@
+.hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  color: #4c3025;
+  background:
+    linear-gradient(90deg, #fffaf2f5, #fffaf2bd 48%, transparent),
+    url("/banner.png") center/cover;
+}
+.hero div {
+  max-width: 600px;
+}
+.hero h1 {
+  margin: 0.25rem 0;
+  font:
+    500 clamp(3rem, 7vw, 6rem) / 1 Georgia,
+    serif;
+  color: #4c3025;
+  text-align: left;
+}
+.hero small,
+.heading small,
+.gift small,
+.form > small,
+.order aside > small {
+  letter-spacing: 0.2em;
+  color: #a75c3a;
+}
+.hero b {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  background: #4c3025;
+  color: #fff;
+  font-size: 0.78rem;
+}
+.main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2.5rem 1.5rem;
+}
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+.search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 260px;
+  padding: 0.7rem 1rem;
+  border: 1px solid #ddc6b5;
+  border-radius: 999px;
+  background: #fff;
+}
+.search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+.search button {
+  border: 0;
+  background: transparent;
+}
+.categories {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+.categories button,
+.switch {
+  padding: 0.6rem 0.8rem;
+  border: 0;
+  border-radius: 999px;
+  background: #f2e2d6;
+  color: #633f30;
+}
+.categories .active {
+  background: #633f30;
+  color: #fff;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin: 2.5rem 0 1rem;
+}
+.heading h2,
+.gift h2,
+.order h2 {
+  margin: 0.2rem 0;
+  text-align: left;
+  color: #4c3025;
+  font:
+    2rem Georgia,
+    serif;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.1rem;
+}
+.card {
+  overflow: hidden;
+  border-radius: 100px 100px 18px 18px;
+  background: #fff;
+  box-shadow: 0 10px 28px #80512a14;
+}
+.card > img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  margin: 0;
+}
+.card > div {
+  padding: 1rem;
+}
+.card span {
+  display: inline-block;
+  margin-right: 0.45rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 99px;
+  background: #f7e6da;
+  color: #a0502e;
+  font-size: 0.68rem;
+}
+.card small {
+  color: #9b8378;
+}
+.card h3 {
+  min-height: 2.4em;
+  margin: 0.65rem 0 0.25rem;
+  font:
+    1.05rem Georgia,
+    serif;
+}
+.card p {
+  min-height: 2.6em;
+  margin: 0.2rem 0;
+  color: #806a61;
+  font-size: 0.78rem;
+}
+.card footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+.card footer > div {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.card footer button {
+  width: 31px;
+  height: 31px;
+  border: 0;
+  border-radius: 50%;
+  background: #633f30;
+  color: #fff;
+}
+.card footer button:disabled {
+  opacity: 0.3;
+}
+.empty {
+  text-align: center;
+  padding: 3rem;
+}
+.chefSet {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  padding: 1.2rem 1.4rem;
+  border: 1px solid #dbc2ae;
+  border-radius: 20px;
+  background: #fffaf4;
+}
+.chefSet small {
+  color: #a75c3a;
+  letter-spacing: 0.18em;
+}
+.chefSet h2 {
+  margin: 0.2rem 0;
+  text-align: left;
+  color: #4c3025;
+  font:
+    1.35rem Georgia,
+    serif;
+}
+.chefSet p {
+  margin: 0;
+  color: #806a61;
+  font-size: 0.8rem;
+}
+.chefSet button {
+  min-width: 135px;
+  padding: 0.75rem;
+  border: 1px solid #633f30;
+  border-radius: 14px;
+  background: #fff;
+  color: #633f30;
+}
+.chefSet button:hover {
+  background: #633f30;
+  color: #fff;
+}
+.chefSet button b,
+.chefSet button span {
+  display: block;
+}
+.chefSet button span {
+  margin-top: 0.2rem;
+  font-size: 0.7rem;
+}
+.gift {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding: 2rem;
+  border-radius: 28px;
+  background: #efe0d3;
+}
+.gift > button {
+  align-self: center;
+  padding: 0.85rem 1.2rem;
+  border: 0;
+  border-radius: 99px;
+  background: #633f30;
+  color: #fff;
+}
+.giftBuilder {
+  grid-column: 1/-1;
+  padding-top: 1rem;
+  border-top: 1px solid #d2b8a6;
+}
+.giftBuilder > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+.giftBuilder label {
+  display: flex;
+  gap: 0.45rem;
+  padding: 0.65rem;
+  border: 1px solid #d5bbaa;
+  border-radius: 10px;
+  background: #fff;
+}
+.giftBuilder label small {
+  margin-left: auto;
+  letter-spacing: 0;
+}
+.giftBuilder .selectedGift {
+  border-color: #a75c3a;
+  background: #fff6ed;
+}
+.giftBuilder > input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 0.8rem;
+  padding: 0.8rem;
+  border: 1px solid #d5bbaa;
+  border-radius: 10px;
+}
+.order {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+.form,
+.order aside {
+  padding: 2rem;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 10px 28px #80512a12;
+}
+.form > label {
+  display: grid;
+  gap: 0.35rem;
+  margin: 1rem 0;
+}
+.form input,
+.form select,
+.form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddc6b5;
+  border-radius: 10px;
+  background: #fff;
+}
+.form textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+.form em {
+  color: #8a756c;
+  font-size: 0.72rem;
+  font-style: normal;
+}
+.payment {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+.payment > b {
+  grid-column: 1/-1;
+}
+.payment button {
+  padding: 0.85rem;
+  border: 1px solid #ddc6b5;
+  border-radius: 12px;
+  background: #fff;
+  text-align: left;
+}
+.payment button small {
+  display: block;
+  margin-top: 0.25rem;
+  color: #8a756c;
+}
+.payment .chosen {
+  border: 2px solid #633f30;
+  background: #fff6ed;
+}
+.customer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+}
+.customer label {
+  display: grid;
+  gap: 0.35rem;
+}
+.order aside {
+  align-self: start;
+  position: sticky;
+  top: 1rem;
+  background: #4c3025;
+  color: #fff;
+}
+.order aside h2 {
+  color: #fff;
+}
+.summaryList p {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid #ffffff25;
+  font-size: 0.82rem;
+}
+.summaryItem {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid #ffffff25;
+}
+.summaryItem span b,
+.summaryItem span small {
+  display: block;
+}
+.summaryItem span b {
+  font-size: 0.78rem;
+}
+.summaryItem span small {
+  margin-top: 0.2rem;
+  color: #d9c6bc;
+}
+.summaryItem > div {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.summaryItem > div button {
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #4c3025;
+}
+.cancelItem {
+  padding: 0.3rem 0.45rem;
+  border: 1px solid #e7b7ad;
+  border-radius: 7px;
+  background: transparent;
+  color: #ffd6cf;
+  font-size: 0.65rem;
+}
+.coupon {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+}
+.coupon input {
+  min-width: 0;
+  flex: 1;
+  padding: 0.65rem;
+  border: 0;
+  border-radius: 8px;
+}
+.coupon button {
+  padding: 0.65rem 0.75rem;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+  color: #4c3025;
+}
+.couponHint {
+  color: #d9c6bc;
+}
+.discount {
+  margin: 0.6rem 0;
+  color: #ffd99b;
+  text-align: right;
+}
+.cancelAll {
+  width: 100%;
+  margin-bottom: 0.55rem;
+  padding: 0.7rem;
+  border: 1px solid #d79d91;
+  border-radius: 99px;
+  background: transparent;
+  color: #ffd6cf;
+}
+.muted {
+  color: #d9c6bc;
+}
+.pickupLine {
+  padding: 1rem 0;
+  border-bottom: 1px solid #ffffff25;
+}
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin: 1rem 0;
+}
+.total strong {
+  font-size: 2rem;
+}
+.confirm {
+  width: 100%;
+  padding: 1rem;
+  border: 0;
+  border-radius: 99px;
+  background: #e7b276;
+  color: #41271e;
+  font-weight: 800;
+}
+.error {
+  padding: 0.65rem;
+  border-radius: 8px;
+  background: #ffe0de;
+  color: #8b241d;
+  font-size: 0.8rem;
+}
+.complete {
+  max-width: 580px;
+  margin: 5rem auto;
+  padding: 3rem;
+  border-radius: 30px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 20px 60px #80512a25;
+}
+.complete > span {
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  margin: auto;
+  border-radius: 50%;
+  background: #5f7a4d;
+  color: #fff;
+  font-size: 2rem;
+}
+.complete h1 {
+  font-family: Georgia, serif;
+}
+.orderNo b {
+  font-size: 1.7rem;
+}
+.complete > div {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 16px;
+  background: #f2e2d6;
+}
+.complete > div p {
+  margin: 0.25rem;
+}
+.complete button {
+  padding: 0.8rem 1.2rem;
+  border: 0;
+  border-radius: 99px;
+  background: #633f30;
+  color: #fff;
+}
+.complete .reminder {
+  margin-right: 0.4rem;
+  background: #e7b276;
+  color: #41271e;
+}
+.complete .receipt {
+  margin-right: 0.4rem;
+  background: #5f7a4d;
+}
+.main button {
+  cursor: pointer;
+}
+@media (max-width: 950px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .order {
+    grid-template-columns: 1fr;
+  }
+  .order aside {
+    position: static;
+  }
+  .giftBuilder > div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .categories {
+    overflow: auto;
+    flex-wrap: nowrap;
+  }
+  .switch {
+    align-self: flex-start;
+  }
+  .chefSet {
+    grid-template-columns: 1fr 1fr;
+  }
+  .chefSet > div {
+    grid-column: 1/-1;
+  }
+  .gift {
+    grid-template-columns: 1fr;
+  }
+  .giftBuilder {
+    grid-column: 1;
+  }
+  .customer,
+  .payment {
+    grid-template-columns: 1fr;
+  }
+  .payment > b {
+    grid-column: 1;
+  }
+  .hero {
+    min-height: 350px;
+  }
+  .hero div {
+    max-width: 72%;
+  }
+}
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .giftBuilder > div {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    border-radius: 80px 80px 18px 18px;
+  }
+  .form,
+  .order aside,
+  .gift {
+    padding: 1.25rem;
+  }
+  .chefSet {
+    grid-template-columns: 1fr;
+  }
+  .chefSet > div {
+    grid-column: 1;
+  }
+}
